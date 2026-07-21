@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/wandernest-rag-chatbot/mlruns/734906191478027402/4856dd36bd5b4f0c8e9657030eb4053f/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '734906191478027402'
+lifecycle_stage: active
+run_id: 4856dd36bd5b4f0c8e9657030eb4053f
+run_name: flawless-croc-444
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784596991455
+status: 1
+tags: []
+user_id: codespace
