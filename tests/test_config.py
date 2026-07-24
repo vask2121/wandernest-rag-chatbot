@@ -17,7 +17,7 @@ def test_config_loaded():
 
 def test_vector_store_type():
     """Test vector store type configuration."""
-    assert Config.VECTOR_STORE_TYPE in ["chroma", "azure_search"]
+    assert Config.VECTOR_STORE_TYPE == "azure_search"
 
 
 def test_mlflow_config():

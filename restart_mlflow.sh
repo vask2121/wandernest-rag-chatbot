@@ -3,18 +3,31 @@
 # Restart MLflow Server Script
 
 echo "Restarting MLflow Server..."
+MLFLOW_PYTHON="/workspaces/wandernest-rag-chatbot/.venv/bin/python"
+MLFLOW_ALLOWED_HOSTS="localhost,localhost:5000,127.0.0.1,127.0.0.1:5000"
+MLFLOW_CORS_ORIGINS="http://localhost:5000"
+
+if [[ "${CODESPACES:-false}" == "true" && -n "${CODESPACE_NAME:-}" && -n "${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN:-}" ]]; then
+    CODESPACE_HOST="${CODESPACE_NAME}-5000.${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}"
+    MLFLOW_ALLOWED_HOSTS="${MLFLOW_ALLOWED_HOSTS},${CODESPACE_HOST}"
+    MLFLOW_CORS_ORIGINS="${MLFLOW_CORS_ORIGINS},https://${CODESPACE_HOST}"
+fi
 
 # Step 1: Kill existing MLflow processes
 echo "Stopping existing MLflow processes..."
-pkill -f "mlflow server" || echo "No existing MLflow process found"
-sleep 2
+pkill -f "mlflow server" || true
+pkill -f "mlflow.server.fastapi_app" || true
+lsof -ti tcp:5000 | xargs -r kill -9 || true
+sleep 1
 
 # Step 2: Start fresh MLflow server
 echo "Starting MLflow server on http://localhost:5000..."
-nohup mlflow server --host 127.0.0.1 --port 5000 > mlflow.log 2>&1 &
-
-# Wait a moment for server to start
-sleep 3
+nohup "$MLFLOW_PYTHON" -m mlflow server \
+    --host 0.0.0.0 \
+    --port 5000 \
+    --allowed-hosts "${MLFLOW_ALLOWED_HOSTS}" \
+    --cors-allowed-origins "${MLFLOW_CORS_ORIGINS}" \
+    > mlflow.log 2>&1 &
 
 # Check if server is running
 if curl -s http://localhost:5000/health > /dev/null 2>&1; then

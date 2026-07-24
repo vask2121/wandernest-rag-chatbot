@@ -17,6 +17,7 @@ from src.search_engine import TravelSearchEngine
 from src.config import Config
 import src.monitoring  # Enable MLflow/Azure Monitor
 import time
+from guardrails.content_safety import _coerce_text
 
 # HINT: Set page config with title and layout
 st.set_page_config(page_title="WanderNest Travels - AI Assistant", layout="wide")  # HINT: "WanderNest Travels - AI Assistant", "wide"
@@ -54,7 +55,7 @@ def display_results(results, query_text, generated_response):
     # HINT: Show AI Response
     st.subheader("AI Response")  
     with st.container():
-        normalized_response = str(generated_response)
+        normalized_response = _coerce_text(generated_response)
         normalized_response = normalized_response.replace("\\n", "\n")
         normalized_response = normalized_response.replace("\\r", "\r")
         normalized_response = normalized_response.replace("\\t", "\t")

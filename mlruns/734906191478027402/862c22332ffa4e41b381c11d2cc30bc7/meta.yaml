@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/wandernest-rag-chatbot/mlruns/734906191478027402/862c22332ffa4e41b381c11d2cc30bc7/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '734906191478027402'
+lifecycle_stage: active
+run_id: 862c22332ffa4e41b381c11d2cc30bc7
+run_name: thoughtful-quail-853
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784763420028
+status: 1
+tags: []
+user_id: codespace

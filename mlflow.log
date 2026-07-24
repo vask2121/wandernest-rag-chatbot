@@ -1,0 +1,87 @@
+/workspaces/wandernest-rag-chatbot/.venv/lib/python3.12/site-packages/fastmcp/server/auth/providers/jwt.py:10: AuthlibDeprecationWarning: authlib.jose module is deprecated, please use joserfc instead.
+It will be compatible before version 2.0.0.
+  from authlib.jose import JsonWebKey, JsonWebToken
+/workspaces/wandernest-rag-chatbot/.venv/lib/python3.12/site-packages/mlflow/gateway/config.py:454: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+  class Route(ConfigModel):
+[MLflow] Security middleware enabled. Allowed hosts: localhost, localhost:5000, 127.0.0.1, and 2 more. CORS origins: http://localhost:5000, https://ubiquitous-space-train-q766qqgpw6jxh99jq-5000.app.github.dev.
+INFO:     Uvicorn running on http://0.0.0.0:5000 (Press CTRL+C to quit)
+INFO:     Started parent process [24431]
+/workspaces/wandernest-rag-chatbot/.venv/lib/python3.12/site-packages/fastapi/middleware/wsgi.py:1: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import (
+INFO:     Started server process [24434]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+/workspaces/wandernest-rag-chatbot/.venv/lib/python3.12/site-packages/fastapi/middleware/wsgi.py:1: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import (
+INFO:     Started server process [24436]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+/workspaces/wandernest-rag-chatbot/.venv/lib/python3.12/site-packages/fastapi/middleware/wsgi.py:1: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import (
+INFO:     Started server process [24433]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+/workspaces/wandernest-rag-chatbot/.venv/lib/python3.12/site-packages/fastapi/middleware/wsgi.py:1: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import (
+INFO:     Started server process [24435]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:50214 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35962 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=travel-search-rag HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38534 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38550 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=travel-search-rag HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=travel-search-rag HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "POST /api/2.0/mlflow/runs/create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "POST /api/2.0/mlflow/runs/log-parameter HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "POST /api/2.0/mlflow/runs/log-parameter HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "POST /api/2.0/mlflow/runs/log-metric HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "GET /api/2.0/mlflow/runs/get?run_uuid=52c96bd88162495caffe43584162d3bd&run_id=52c96bd88162495caffe43584162d3bd HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "POST /api/2.0/mlflow/runs/update HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=travel-search-rag HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "POST /api/2.0/mlflow/runs/create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33948 - "GET /api/2.0/mlflow/runs/get?run_uuid=ae4cba75e0fb4a27932e8c3793c00e91&run_id=ae4cba75e0fb4a27932e8c3793c00e91 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33948 - "POST /api/2.0/mlflow/runs/update HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "GET / HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "POST /graphql HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "POST /ajax-api/2.0/mlflow/experiments/search-datasets HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "GET /ajax-api/2.0/mlflow/gateway-proxy?gateway_path=api%2F2.0%2Fendpoints%2F HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "POST /ajax-api/2.0/mlflow/logged-models/search HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "GET /ajax-api/2.0/mlflow/registered-models/search?filter=&max_results=25&order_by=name+ASC HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "GET /static-files/static/js/3912.4ccb2a0a.chunk.js HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "GET /ajax-api/2.0/mlflow/registered-models/search?filter=tags.%60mlflow.prompt.is_prompt%60+%3D+%27true%27 HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     127.0.0.1:52456 - "HEAD / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     49.207.147.5:0 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK
+INFO:     49.207.147.5:0 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK

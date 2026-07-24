@@ -30,7 +30,7 @@ class Config:
     # ====================
     # Vector Store Configuration
     # ====================
-    VECTOR_STORE_TYPE = os.getenv("VECTOR_STORE_TYPE", "chroma").strip().lower()
+    VECTOR_STORE_TYPE = os.getenv("VECTOR_STORE_TYPE", "azure_search").strip().lower()
     CHROMA_PERSIST_DIRECTORY = os.getenv("CHROMA_PERSIST_DIRECTORY", "./chroma_db")
     CHROMA_COLLECTION_NAME = os.getenv("CHROMA_COLLECTION_NAME", "travel-kb")
     

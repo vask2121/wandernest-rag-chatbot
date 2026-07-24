@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/wandernest-rag-chatbot/mlruns/734906191478027402/2212163d45e34b4e9641c04c4e729083/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '734906191478027402'
+lifecycle_stage: active
+run_id: 2212163d45e34b4e9641c04c4e729083
+run_name: luminous-cub-723
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784787417208
+status: 1
+tags: []
+user_id: codespace
